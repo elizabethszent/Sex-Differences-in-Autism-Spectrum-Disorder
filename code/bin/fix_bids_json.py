@@ -1,0 +1,1 @@
+../utils/fix_bids_json.py
